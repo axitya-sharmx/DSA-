@@ -294,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/axitya-sharmx/DSA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0148-sort-list](https://github.com/axitya-sharmx/DSA-/tree/master/0148-sort-list) |
+| [0191-number-of-1-bits](https://github.com/axitya-sharmx/DSA-/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/axitya-sharmx/DSA-/tree/master/0240-search-a-2d-matrix-ii) |
 ## Matrix
 |  |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/axitya-sharmx/DSA-/tree/master/0191-number-of-1-bits) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/axitya-sharmx/DSA-/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Z Algorithm
 |  |
